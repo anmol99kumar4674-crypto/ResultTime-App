@@ -29,9 +29,9 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          if [ -f "Thanos-Android-App-Project.zip" ]; then
+          if [ -f "Thanos-Android-App-fullscreen-video-fixed.zip" ]; then
             mkdir -p _thanos_project
-            unzip -oq "Thanos-Android-App-Project.zip" -d _thanos_project
+            unzip -oq "Thanos-Android-App-fullscreen-video-fixed.zip" -d _thanos_project
             SEARCH_ROOT="_thanos_project"
           elif [ -f "Thanos-Android-App-Project-fullscreen-crash-fixed.zip" ]; then
             mkdir -p _thanos_project
