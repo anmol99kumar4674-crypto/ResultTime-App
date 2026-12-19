@@ -29,13 +29,13 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          if [ -f "Thanos-Professional-UI.zip" ]; then
+          if [ -f "Thanos-Downloads-InApp-AutoRefresh.zip" ]; then
             mkdir -p _thanos_project
-            unzip -oq "Thanos-Professional-UI.zip" -d _thanos_project
+            unzip -oq "Thanos-Downloads-InApp-AutoRefresh.zip" -d _thanos_project
             SEARCH_ROOT="_thanos_project"
-          elif [ -f "Thanos-Professional-UI.zip" ]; then
+          elif [ -f "Thanos-Downloads-InApp-AutoRefresh.zip" ]; then
             mkdir -p _thanos_project
-            unzip -oq "Thanos-Professional-UI.zip" -d _thanos_project
+            unzip -oq "Thanos-Downloads-InApp-AutoRefresh.zip" -d _thanos_project
             SEARCH_ROOT="_thanos_project"
           else
             SEARCH_ROOT="."
